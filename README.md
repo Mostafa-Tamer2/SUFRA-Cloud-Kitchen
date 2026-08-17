@@ -209,9 +209,9 @@ Sufra was developed by a team of developers as part of the **ITI MEARN Stack Gra
 
 | Name | Github |
 | --- | --- |
-| Shahd Wageeh | https://github.com/ShahdWageeh |
-| Mustafa Osama | https://github.com/mustafaaosamaa |
 | Mostafa Tamer | https://github.com/Mostafa-Tamer2 |
+| Mustafa Osama | https://github.com/mustafaaosamaa |
+| Shahd Wageeh | https://github.com/ShahdWageeh |
 | Omar Yasser | https://github.com/omaryasserreda9 |
 | Mohamed Ibrahim | https://github.com/germanpt |
 
